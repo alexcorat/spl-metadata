@@ -1,0 +1,7 @@
+{
+  "name": "Dollar Z",
+  "symbol": "USDTZ",
+  "description": "An SPL token example with 6 decimals.",
+  "image": "https://your-domain.com/logo.png",
+  "attributes": []
+}
